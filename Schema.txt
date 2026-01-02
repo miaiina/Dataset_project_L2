@@ -1,0 +1,37 @@
+product_types
+-------------
+id (PK)
+name (ex: "jewelry", "bags")
+
+categories
+----------
+id (PK)
+product_type_id (FK → product_types.id)
+name (ex: "Colliers", "Sacs à main")
+
+products
+--------
+id (PK)
+category_id (FK → categories.id)
+name
+price_min
+price_max
+currency
+discount_percent
+stock_quantity
+is_available
+brand
+url
+
+colors
+------
+id (PK)
+product_id (FK → products.id)
+color_name (ex: "Noir", "Or")
+
+product_images
+--------------
+id (PK)
+product_id (FK → products.id)
+image_url_list
+image_url_view
